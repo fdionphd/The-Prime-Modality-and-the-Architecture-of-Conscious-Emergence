@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-28
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398440
 **Subject:** Consciousness Studies
@@ -194,4 +194,4 @@ Wilber, K. (2000). *Sex, ecology, spirituality: The spirit of evolution* (2nd ed
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Prime Modality and the Architecture of Conscious Emergence*. TUOS Press. https://doi.org/10.5281/zenodo.18398440. ORCID: 0009-0008-2558-4897.
+Dion Fryson, Ph.D. (2024). *The Prime Modality and the Architecture of Conscious Emergence*. TUOS Press. https://doi.org/10.5281/zenodo.18398440. ORCID: 0009-0008-2558-4897.
